@@ -1,0 +1,213 @@
+# Photography Portfolio Configuration
+# Each [[images]] entry defines one slide in the portfolio
+# Frame: slug-based identifier for per-image CSS frame treatment
+# Mat/accent colors derived from CIELAB analysis of each photograph
+
+[[images]]
+filename = "Canon AE1 ilford delta 100 ISO April 25, 2018 4-46 PM.JPG"
+slug = "01"
+camera = "Canon AE-1"
+settings = "?mm · f/? · 1/?s · Ilford Delta 100"
+year = "2018"
+medium = "film"
+frame = "01"
+mat_color = "#e8e8ec"
+accent_color = "#7a8090"
+
+[[images]]
+filename = "X100F-23 mm-f:2.8-1:13-June 23, 2018 at 12-48 AM.jpg"
+slug = "02"
+camera = "Fujifilm X100F"
+settings = "23mm · f/2.8 · 1/13s · ISO 8000"
+year = "2018"
+medium = "digital"
+frame = "02"
+mat_color = "#12141c"
+accent_color = "#b8960b"
+
+[[images]]
+filename = "X100F-23 mm-f:2-1:100-June 25, 2018 at 5-51 AM.jpg"
+slug = "03"
+camera = "Fujifilm X100F"
+settings = "23mm · f/2 · 1/100s · ISO 200"
+year = "2018"
+medium = "digital"
+frame = "03"
+mat_color = "#1e0e14"
+accent_color = "#c07840"
+
+[[images]]
+filename = "July 20 2018 11-55 AM.JPG"
+slug = "04"
+camera = "Yashica 120mm"
+settings = "80mm · f/3.5 · 1/?s · Kodak Ektar 100"
+year = "2018"
+medium = "film"
+frame = "04"
+mat_color = "#f0e8dc"
+accent_color = "#2a5a3a"
+
+[[images]]
+filename = "Fujifilm X-H1 f:1 1:6400 50mm February 19, 20218-47 PM.jpg"
+slug = "05"
+camera = "Fujifilm X-H1"
+settings = "50mm · f/1 · 1/6400s · ISO 51200"
+year = "2021"
+medium = "digital"
+frame = "05"
+mat_color = "#0a0a0e"
+accent_color = "#b89050"
+
+[[images]]
+filename = "Fujifilm X-H1 f:1 1:13 February 19, 2021 8-46 PM.jpg"
+slug = "06"
+camera = "Fujifilm X-H1"
+settings = "50mm · f/1 · 1/13s · ISO 2500"
+year = "2021"
+medium = "digital"
+frame = "06"
+mat_color = "#140a06"
+accent_color = "#c06828"
+
+[[images]]
+filename = "NIKON COOLPIX S3300-f:3.8 1:320 February 19, 2021 8-41 PM.jpg"
+slug = "07"
+camera = "Nikon Coolpix S3300"
+settings = "26mm · f/3.8 · 1/320s · ISO 80"
+year = "2021"
+medium = "digital"
+frame = "07"
+mat_color = "#f0ece4"
+accent_color = "#3a5060"
+
+[[images]]
+filename = "LeicaQ2 Mono HDR.jpg"
+slug = "08"
+camera = "Leica Q2 Monochrom"
+settings = "28mm · f/1.7 · 1/3200s · ISO 400"
+year = "2021"
+medium = "digital"
+frame = "08"
+mat_color = "#e4e4e8"
+accent_color = "#5a6070"
+
+[[images]]
+filename = "Fujifil FinePix XP50 f:6.2 1:1000.jpg"
+slug = "09"
+camera = "Fujifilm FinePix XP50"
+settings = "28mm · f/6.2 · 1/1000s · ISO 100"
+year = "2023"
+medium = "digital"
+frame = "09"
+mat_color = "#0e1618"
+accent_color = "#a08030"
+
+[[images]]
+filename = "LeicaQ2Mono-12500ISO-28mm-f:1.7-1:4-September 5, 2024 at 3-08 PM.jpg"
+slug = "10"
+camera = "Leica Q2 Monochrom"
+settings = "28mm · f/1.7 · 1/4s · ISO 12500"
+year = "2024"
+medium = "digital"
+frame = "10"
+mat_color = "#14140e"
+accent_color = "#7a8050"
+
+[[images]]
+filename = "iphone17pro also.JPG"
+slug = "11"
+camera = "iPhone 17 Pro"
+settings = "24mm · f/1.78 · 1/4s · ISO 100"
+year = "2025"
+medium = "digital"
+frame = "11"
+mat_color = "#100c08"
+accent_color = "#b07830"
+
+[[images]]
+filename = "iphone17pro.JPG"
+slug = "12"
+camera = "iPhone 17 Pro"
+settings = "24mm · f/1.78 · 1/5587s · ISO 64"
+year = "2025"
+medium = "digital"
+frame = "12"
+mat_color = "#1e1a18"
+accent_color = "#c07020"
+
+[[images]]
+filename = "iphone17pro also also.jpg"
+slug = "13"
+camera = "iPhone 17 Pro"
+settings = "120mm · f/2.8 · 1/630s · ISO 25"
+year = "2025"
+medium = "digital"
+frame = "13"
+mat_color = "#ece0cc"
+accent_color = "#2a5070"
+
+[[images]]
+filename = "Bessa R3M Ilford delta 100 ISO November 14, 2025 8-13 PM.jpg"
+slug = "14"
+camera = "Voigtlander Bessa R3M"
+settings = "?mm · f/? · 1/?s · Ilford Delta 100"
+year = "2025"
+medium = "film"
+frame = "14"
+mat_color = "#f0ece4"
+accent_color = "#8a7860"
+
+[[images]]
+filename = "Pentax17-Harman pheonix 200 ISO Nov 28, 20251-48 AM.jpg"
+slug = "15"
+camera = "Pentax 17"
+settings = "25mm · f/3.5 · 1/?s · Harman Phoenix 200"
+year = "2025"
+medium = "film"
+frame = "15"
+mat_color = "#140c06"
+accent_color = "#c88030"
+
+[[images]]
+filename = "Pentax17 Ektar 100 ISO Nov 30, 2025 6-33 PM.jpg"
+slug = "16"
+camera = "Pentax 17"
+settings = "25mm · f/3.5 · 1/?s · Kodak Ektar 100"
+year = "2025"
+medium = "film"
+frame = "16"
+mat_color = "#ece4d4"
+accent_color = "#8a4428"
+
+[[images]]
+filename = "Pentax17 Ortho 80 ISO Nov 30, 2025 6-42 PM.jpg"
+slug = "17"
+camera = "Pentax 17"
+settings = "25mm · f/3.5 · 1/?s · Ilford Ortho 80"
+year = "2025"
+medium = "film"
+frame = "17"
+mat_color = "#e4dcd4"
+accent_color = "#5a6a4a"
+
+[[images]]
+filename = "NikonZR-50ISO-28 mm-f:16-1:30-March 6, 2026 at 12-33 AM.jpg"
+slug = "18"
+camera = "Nikon ZR"
+settings = "28mm · f/16 · 1/30s · ISO 50"
+year = "2026"
+medium = "digital"
+frame = "18"
+mat_color = "#e8e4e0"
+accent_color = "#8b3020"
+
+[[images]]
+filename = "NikonZR-50ISO-28 mm-f:16-1:13-March 6, 2026 at 12-33 AM.jpg"
+slug = "19"
+camera = "Nikon ZR"
+settings = "28mm · f/16 · 1/13s · ISO 50"
+year = "2026"
+medium = "digital"
+frame = "19"
+mat_color = "#180808"
+accent_color = "#a03020"
