@@ -2,7 +2,7 @@
 
 **Daniel's photography portfolio.**
 
-**Live site: [eduardopava11.github.io/apple-camera-portfolio](https://eduardopava11.github.io/apple-camera-portfolio/)**
+**Live site:** https://eduardopava11.github.io/apple-camera-portfolio/
 
 23 photographs across 11 cameras, film and digital, 2018 to 2026. Shot in Edmonton and elsewhere on everything from a Yashica 120 medium-format TLR and a Pentax 17 half-frame to a Leica Q2 Monochrom and an iPhone 17 Pro.
 
