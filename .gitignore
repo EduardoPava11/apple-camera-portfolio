@@ -1,7 +1,7 @@
 # Original source photos (large, messy filenames — dist/images/ has clean copies)
 *.JPG
 *.jpg
-!dist/images/*.jpg
+!docs/images/*.jpg
 
 # Rust build artifacts
 generator/target/
